@@ -21,6 +21,8 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import parse_qs, quote, urlparse
 from urllib.request import Request, urlopen
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parent
 PUBLIC_ROOT = ROOT / "public"
 ENV_PATH = ROOT / ".env"
